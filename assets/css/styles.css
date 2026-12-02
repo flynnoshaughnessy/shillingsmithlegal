@@ -477,11 +477,6 @@ a.footer-contact:hover { color: var(--gold-light); }
   display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
   padding: clamp(44px, 6vw, 72px) clamp(24px, 5vw, 64px);
 }
-/* Soft divider: a hairline that fades out at both ends */
-.pa-split__pitch::before {
-  content: ""; position: absolute; left: 0; top: 12%; bottom: 12%; width: 1px;
-  background: linear-gradient(180deg, rgba(184, 154, 94, 0), rgba(184, 154, 94, 0.5) 50%, rgba(184, 154, 94, 0));
-}
 .pa-split__pitch h2 {
   font-style: italic; font-weight: 500; font-size: clamp(2rem, 3.6vw, 3.1rem); line-height: 1.1; max-width: 13em;
 }
@@ -512,7 +507,7 @@ a.footer-contact:hover { color: var(--gold-light); }
   .pa-split__list { padding-bottom: 32px; }
   .pa-split__pitch { padding-top: 40px; }
   .pa-split__pitch::before {
-    top: 0; bottom: auto; left: 10%; right: 10%; width: auto; height: 1px;
+    content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
     background: linear-gradient(90deg, rgba(184, 154, 94, 0), rgba(184, 154, 94, 0.5) 50%, rgba(184, 154, 94, 0));
   }
   .pa-strip__inner { flex-direction: column; text-align: center; }
