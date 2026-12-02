@@ -39,7 +39,7 @@ Then open http://localhost:8000.
 - **Colors and fonts:** set as CSS custom properties at the top of `assets/css/styles.css`. Headings use *Newsreader* and body text uses *Public Sans*, both from Google Fonts.
 - **Header and footer:** each page carries its own copy of the header and footer. Changes to the navigation, phone, address, or footer must be made in all 10 HTML files (a find-and-replace across `*.html` handles this).
 - **Navigation:** the Practice Areas item opens a dropdown listing each practice page. It opens on hover or with the chevron button on desktop, and with the chevron button in the mobile menu.
-- **Practice-area pages** follow the v2 practice-area template: a full-width photo hero with the practice name, a diamond-bulleted list of services beside an italic headline, short description, and consultation button, a sketched landscape divider, and a navy "Trusted … Counsel in New York" strip.
+- **Practice-area pages** follow the v2 practice-area template: a full-width photo hero with the practice name, a diamond-bulleted list of services (serif titles, optional one-line descriptions, gold hairline rules) beside an italic headline, short description, and consultation button, a sketched landscape divider, and a navy "Trusted … Counsel in New York" strip.
 
 ## Before launch: items to confirm with the firm
 
