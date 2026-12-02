@@ -46,8 +46,9 @@ Then open http://localhost:8000.
 **Content and facts**
 - [ ] Verify the firm details: name, address (1961 Route 6, Carmel, NY 10512), phone ((845) 225-7500), email (waslaw@shillinglegal.com), and hours (Mon–Fri, 8 AM–5 PM, by appointment).
 - [ ] Get firm approval for all practice-area copy and service lists. They are drafted from the current site's practice-areas page, and no services beyond those lists are claimed.
-- [ ] Confirm the "Serving our community for decades" claim on the home page ribbon.
-- [ ] **Attorneys page:** replace the four placeholder cards in `attorneys.html` with verified names, titles, photos, and biographies, and add or remove cards to match the team.
+- [x] "Serving our community for decades" (home page ribbon) matches the firm's current site.
+- [ ] **Attorneys page:** the profiles for William A. Shilling, Jr. and Frank J. Smith III were copied word for word from the bios on the firm's current site (shillinglegal.com/attorneys/) in December 2026. Confirm they are current, and supply headshots if wanted. Each profile shows an initials monogram until a photo is added.
+- [ ] History details added from the current site: the founding attorney has practised in Putnam County since 1983, the firm was formed in 2007, and the office is "off Route 6, just minutes from Interstate 84". Confirm these.
 
 **Imagery**
 - [ ] Confirm the licensing or ownership of all imagery in `assets/img/` before launch:
@@ -60,12 +61,13 @@ Then open http://localhost:8000.
 - [ ] No live booking is offered. "Schedule a consultation" buttons link to the Contact page, which asks visitors to call.
 
 **Legal notices**
-- [ ] The footer and contact page include draft notices ("Attorney Advertising", "not legal advice", "does not create an attorney–client relationship"). Confirm the wording the firm wants, including New York advertising-rule requirements.
+- [ ] The footer uses the firm's existing disclaimer from its current site, word for word. It also carries an "Attorney Advertising" label, which the current site does not have: confirm whether to keep it, given New York's advertising rules. The contact form note says contacting the firm does not create an attorney–client relationship; confirm that wording too.
+- [ ] The footer links to Facebook (`facebook.com/shillinglegal`) and X/Twitter (`twitter.com/shillinglegal`), as the current site does. Confirm both accounts are still active, or remove the links.
 - [ ] Add a privacy policy if the firm requires one, especially once a form handler is connected.
 
 **Technical**
 - [ ] **At launch, remove the `<meta name="robots" content="noindex, nofollow">` tag from every HTML page.** It keeps search engines from indexing the draft site while it is under review.
-- [ ] The Contact page embeds Google Maps by address. Confirm the pin location.
+- [x] The Contact page map uses the same Google Maps business-listing embed as the current site.
 - [ ] Add analytics, if wanted, and set the canonical domain, a sitemap, and social preview images once hosting is chosen.
 
 ## Accessibility notes
