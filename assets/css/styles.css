@@ -294,6 +294,9 @@ ul { margin: 0; padding: 0; }
   color: rgba(255, 255, 255, 0.94); font-size: clamp(1.05rem, 1.3vw, 1.15rem); line-height: 1.55;
   max-width: 23em; margin: 24px 0 28px;
 }
+.hero-a--sub { min-height: clamp(400px, 32vw, 480px); }
+.hero-a--sub h1 { font-size: clamp(2.4rem, 4.6vw, 3.8rem); max-width: 9.5em; }
+.hero-a--sub .hero-a__lede { max-width: 28em; }
 
 @media (max-width: 900px) {
   .hero, .hero--sub { grid-template-columns: 1fr; min-height: 0; }
