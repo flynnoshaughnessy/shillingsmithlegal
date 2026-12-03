@@ -9,7 +9,6 @@ There's no build step and there are no dependencies. Every page is plain HTML th
 | File | Page |
 | --- | --- |
 | `index.html` | Home |
-| `about.html` | About the Firm |
 | `attorneys.html` | Attorneys (placeholder profiles) |
 | `practice-areas.html` | Practice Areas overview |
 | `real-estate.html` | Real Estate |
@@ -55,8 +54,8 @@ Then open http://localhost:8000.
 - [ ] Confirm the licensing or ownership of all imagery in `assets/img/` before launch:
   - `practice-real-estate.jpg`, `practice-land-use.jpg`, `practice-estate.jpg`, `practice-corporate.jpg`, `practice-litigation.jpg`: practice-page hero images supplied by the project team (autumn Carmel home, fenced Hudson Valley meadow, lakeside overlook, Main Street storefronts, historic courthouse). If they are AI-generated, check that the generator's terms permit commercial use and that they don't depict identifiable real properties in a misleading way.
   - `landscape-sketch.webp`: the sketched landscape divider on the practice pages, extracted from the v2 template image and upscaled.
-  - `hero-lake.jpg`: full-width lake hero used on Home, About, and Attorneys (2172×724), supplied in the approved "Homepage – Glass" design file.
-  - `landscape-dusk.jpg`, `band-oak.jpg`, `band-ridge.jpg`: placeholders **cropped from the AI-generated design mockups** (About page photo and the closing bands). Replace them with supplied imagery in the same style, at about 1600px wide.
+  - `hero-lake.jpg`: full-width lake hero used on Home and Attorneys (2172×724), supplied in the approved "Homepage – Glass" design file.
+  - `band-oak.jpg`, `band-ridge.jpg`: placeholders **cropped from the AI-generated design mockups** (the closing bands). Replace them with supplied imagery in the same style, at about 1600px wide.
 
 **Contact form**
 - [ ] The contact form is **not connected to a server**. For now it validates the input and opens the visitor's email app with a pre-filled message to the office, and the page says so. To send submissions directly, connect a tested form handler (Formspree, Netlify Forms, or the host's own), update `contact.html` and `main.js`, and only then change the on-page wording.
